@@ -1,2 +1,2 @@
 hugo
-scp -r public/* ruben:/var/www/ruben-gonzalez.de/
+rsync -r public/* ruben:/var/www/ruben-gonzalez.de/
