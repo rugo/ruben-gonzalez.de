@@ -26,9 +26,10 @@ affiliations:
         title: "Ph.D. Candidate"
         name: "Radboud University and H-BRS"
         email: "mail@ruben-gonzalez.de"
+        gpg: "mail@ruben-gonzalez.de.asc"
     - affiliation:
         title: "Founder and Chairman"
         name: "RedRocket Hacking"
-        email: "rg@redrocket.club"
-
+        email: "rugo@redrocket.club"
+        gpg: "rugo@redrocket.club.asc"
 ---
