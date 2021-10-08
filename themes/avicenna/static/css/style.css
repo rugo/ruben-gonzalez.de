@@ -136,7 +136,7 @@ h2 code {
 }
 
 .publications .publication {
-    margin-top: 1.5%;
+    margin-top: 0.2%;
 }
 
 .publication .section-1 .publication-date {
@@ -156,7 +156,7 @@ h2 code {
 
 
 .publication .section-3 {
-    margin-top: -.5%;
+    margin-top: -1%;
     font-family: 'Ubuntu Mono', serif;
     text-decoration: none;
 }
@@ -180,7 +180,7 @@ h2 code {
 }
 
 .projects .project {
-    margin-top: 1.5%;
+    margin-top: 0.5%;
 }
 
 .project .section-2 a {
