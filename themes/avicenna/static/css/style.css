@@ -4,10 +4,6 @@ body {
     color: #071013;
 }
 
-a {
-    color: #8C1515;
-}
-
 a:hover {
     text-decoration: underline;
     color: #050517;
@@ -48,11 +44,15 @@ h2 code {
 }
 
 .main_color  {
-    color: #8C1515;
+    /* color: #8C1515; */
 }
 
 .secondary_color {
     color: #071013;
+}
+
+.bold {
+    font-weight: bold;
 }
 
 .email_color {
@@ -65,10 +65,10 @@ h2 code {
 
 .section-subtitle {
     font-family: 'Ubuntu Mono', serif;
+    margin-bottom: 10px;
 }
 
 #profile_picture  {
-    width: 20%;
     height: auto;
     margin-top: 1%;
 }
