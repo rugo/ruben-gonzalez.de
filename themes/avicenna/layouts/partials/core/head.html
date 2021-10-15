@@ -1,6 +1,11 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{ .Site.Params.Description }}">
+    <meta name="keywords" content="{{ .Site.Params.Keywords }}">
+    <meta name="author" content="{{ .Site.Params.Author }}">
+    <meta property="og:image" content="{{ .Site.Params.MetaImage }}">
+
 
     <link rel="stylesheet" href="/css/bootstrap.min.css"
         integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous">
@@ -14,5 +19,4 @@
     {{ if .IsHome }}{{ $title = .Site.Title }}{{ end }}
 
     <title>{{ $title }}</title>
-
 </head>

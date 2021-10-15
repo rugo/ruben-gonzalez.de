@@ -24,3 +24,8 @@ startLevel = 1
 [params]
 # it is used for the copy-right section of your page
 name = "Ruben A. Gonzalez"
+description = "Personal Website of Ruben A. Gonzalez"
+keywords = "post-quantum, pqc, phd, ruben gonzalez, hacking"
+author = "Ruben A. Gonzalez"
+metaimage = "/images/curve.png"
+

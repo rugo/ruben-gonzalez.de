@@ -61,4 +61,9 @@ news_items:
   extra_text: "H-BRS Press Release"
   date: 2019-05-17
   icon: file-text
+- text: "TV Report about RedRocket winning the CyberSecRumble"
+  link: https://wolke.redrocket.club/s/Yb46M3qwwfWgoA3
+  extra_text: "WDR Lokalzeit Bonn"
+  date: 2019-05-17
+  icon: file-text
 ---

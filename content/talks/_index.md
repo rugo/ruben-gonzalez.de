@@ -29,4 +29,8 @@ news_items:
   extra_text: "Cooleleute.live, 2020."
   date: 2020-08-01
   icon: home
+- text: "Real World Crypto in The Actual Real World"
+  extra_text: "DS Lunch Colloquium, Radboud University, 2021."
+  date: 2020-08-01
+  icon: home
 ---
