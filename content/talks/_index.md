@@ -33,7 +33,7 @@ news_items:
   extra_text: "DS Lunch Colloquium, Radboud University, 2021."
   date: 2020-08-01
   icon: home
-- text: "Error Correction Methods for SPA on Blinded Modular Exponentiation"
+- text: "News On Error Correction Methods for SPA on Blinded Modular Exponentiation"
   extra_text: "JIL Hardware-Related Attacks Subgroup, Brussels, 2018"
   date: 2019-08-01
   icon: home
