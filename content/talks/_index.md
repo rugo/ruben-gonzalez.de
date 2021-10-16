@@ -8,7 +8,7 @@ headless: true
 show_news_icons: true
 default_news_icon: "file-text"
 
-num_news: 7
+num_news: 10
 
 news_items:
 - text: "How to Learn (and Teach) Hacking"
@@ -32,5 +32,9 @@ news_items:
 - text: "Real World Crypto in The Actual Real World"
   extra_text: "DS Lunch Colloquium, Radboud University, 2021."
   date: 2020-08-01
+  icon: home
+- text: "Error Correction Methods for SPA on Blinded Modular Exponentiation"
+  extra_text: "JIL Hardware-Related Attacks Subgroup, Brussels, 2018"
+  date: 2019-08-01
   icon: home
 ---
