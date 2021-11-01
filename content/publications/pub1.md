@@ -3,7 +3,7 @@ title: "Verifying Post-Quantum Signatures in 8 kB of RAM"
 authors:
 - R Gonzalez
 - A Hülsing
-- M J. Kannwischer
+- M Kannwischer
 - J Krämer
 - T Lange
 - M Stöttinger

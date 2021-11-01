@@ -8,7 +8,7 @@ content_type: "projects"
 section_settings:
     show_section: true
     title: ''
-    subtitle: 'Involved Software Projects'
+    subtitle: 'Involved Projects'
 ---
 
 home/projects.md

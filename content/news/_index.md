@@ -8,7 +8,7 @@ headless: true
 show_news_icons: true
 default_news_icon: "file-text"
 
-num_news: 7
+num_news: 30
 
 news_items:
 - text: "[Cry.College](https://cry.college): Online Lecture on Modern Cryptography"
@@ -17,6 +17,10 @@ news_items:
   icon: youtube
 - text: "Syntax Aware Fuzzing For Indentifying Parser Differentials"
   extra_text: "Bachelor Thesis Supervision, H-BRS, 2020."
+  date: 2019-01-01
+  icon: file-text
+- text: "Reviewer"
+  extra_text: "Paper on Improving Schindler Style Error Correction, CARDIS, 2019"
   date: 2019-01-01
   icon: file-text
 - text: "HookFTW: A Windows Hooking Library"
