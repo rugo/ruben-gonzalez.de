@@ -11,12 +11,25 @@ default_news_icon: "file-text"
 num_news: 10
 
 news_items:
+- text: "Information Security for Endusers"
+  extra_text: "German Farmers Day 2021"
+  date: 2021-07-23
+  icon: home
+- text: "Laymen's Guide to Information Security "
+  extra_text: "Fraunhofer Academy Training."
+  date: 2021-09-01
+  icon: home
+- text: "Foundations of Modern Cryptography"
+  link: https://www.cybersicherheit.fraunhofer.de/de/kursangebote/basics-it-sicherheit/grundlagen-der-it-sicherheit-kryptographie.html
+  extra_text: "Fraunhofer Academy Training."
+  date: 2021-10-01
+  icon: home
 - text: "How to Learn (and Teach) Hacking"
   link: https://www.youtube.com/watch?v=p6IC-7Nx3r4
   extra_text: "OWASP AppSec, 2019."
   date: 2019-10-01
   icon: youtube
-- text: "AI, Heuristics and NP in Layman's Terms"
+- text: "AI, Heuristics and NP in Laymen's Terms"
   extra_text: "Datenburg, 2018."
   date: 2018-12-01
   icon: home 
