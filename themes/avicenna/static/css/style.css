@@ -175,9 +175,9 @@ h2 code {
     color: white;
 }
 
-.publication .separator {
-    margin-left: -1%;
-}
+/* .publication .separator {
+//     margin-left: -1%;
+} */
 
 .projects .project {
     margin-top: 0.5%;
