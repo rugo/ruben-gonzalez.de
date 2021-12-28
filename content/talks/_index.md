@@ -11,6 +11,11 @@ default_news_icon: "file-text"
 num_news: 10
 
 news_items:
+- text: "Kyber and Post-Quantum Crypto - How does it work?"
+  link: https://media.ccc.de/v/rc3-2021-cwtv-230-kyber-and-post-quantum
+  extra_text: "Chaos Communication Congress, rc3 2021"
+  date: 2021-12-28
+  icon: youtube
 - text: "Information Security for Endusers"
   extra_text: "German Farmers Day 2021"
   date: 2021-07-23
