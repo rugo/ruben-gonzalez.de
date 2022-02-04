@@ -24,7 +24,7 @@ interests:
 affiliations:
     - affiliation:
         title: "Ph.D. Candidate"
-        name: "Radboud University and H-BRS"
+        name: "Radboud University"
         email: "mail@ruben-gonzalez.de"
         gpg: "mail@ruben-gonzalez.de.asc"
     - affiliation:
