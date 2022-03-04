@@ -28,7 +28,7 @@ affiliations:
         email: "mail@ruben-gonzalez.de"
         gpg: "mail@ruben-gonzalez.de.asc"
     - affiliation:
-        title: "Founder and Chairman"
+        title: "Chairman"
         name: "RedRocket Hacking"
         email: "rugo@redrocket.club"
         gpg: "rugo@redrocket.club.asc"
