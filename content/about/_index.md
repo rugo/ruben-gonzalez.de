@@ -28,8 +28,8 @@ affiliations:
         email: "mail@ruben-gonzalez.de"
         gpg: "mail@ruben-gonzalez.de.asc"
     - affiliation:
-        title: "Chairman"
-        name: "RedRocket Hacking"
-        email: "rugo@redrocket.club"
-        gpg: "rugo@redrocket.club.asc"
+        title: "Security Researcher"
+        name: "Neodyme AG"
+        email: "ruben@neodyme.io"
+        gpg: "ruben@neodyme.io.asc"
 ---
