@@ -8,9 +8,37 @@ headless: true
 show_news_icons: true
 default_news_icon: "file-text"
 
-num_news: 10
+num_news: 50
 
 news_items:
+- text: "Hacking Cryptography"
+  extra_text: "DEFCON, Las Vegas"
+  date: 2023-08-15
+  icon: home
+- text: "Attacking Companies: How does it work?"
+  extra_text: "SecIT, Hannover"
+  date: 2023-03-16
+  icon: home
+- text: "Better Information Security Management in Hospital"
+  extra_text: "DMEA"
+  date: 2023-04-30
+  icon: home
+- text: "Hacking Cryptography"
+  extra_text: "Hack in The Box, Amsterdam"
+  date: 2023-04-17
+  icon: home
+- text: "Post-Quantum Migration"
+  extra_text: "BDEW Bundesverband der Energie- und Wasserwirtschaft/German Association of Energy and Water Supply"
+  date: 2022-11-14
+  icon: home
+- text: "Web Application Security"
+  extra_text: "Malta Information Technology Agency"
+  date: 2022-07-20
+  icon: home
+- text: "Security Threat's for Judges and Prosecutors "
+  extra_text: "Deutscher Juristentag/German Attorneys Association"
+  date: 2022-09-20
+  icon: home
 - text: "Kyber and Post-Quantum Crypto - How does it work?"
   link: https://media.ccc.de/v/rc3-2021-cwtv-230-kyber-and-post-quantum
   extra_text: "Chaos Communication Congress, rc3 2021"

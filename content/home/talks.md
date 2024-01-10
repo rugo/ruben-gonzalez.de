@@ -8,7 +8,7 @@ content_type: "talks"
 section_settings:
     show_section: true
     title: ''
-    subtitle: 'Presentations Held'
+    subtitle: 'Presentations Held (Selection)'
 ---
 
 home/news.md

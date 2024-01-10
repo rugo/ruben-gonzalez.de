@@ -11,6 +11,11 @@ default_news_icon: "file-text"
 num_news: 25
 
 news_items:
+- text: "Spiegel Article about Car Hacking"
+  link: https://www.spiegel.de/netzwelt/gadgets/bmw-mercedes-porsche-krankenwagen-hacker-konnten-auf-kundendaten-und-autos-zugreifen-a-bcfe7b40-a365-4802-832d-c520c5a4b446
+  extra_text: "Spiegel"
+  date: 2023-01-07
+  icon: file-text
 - text: "Gamestar Podcast about RedRocket and Game Hacking"
   link: https://www.gamestar.de/artikel/podcast-aoe-2-cheat-hack,3372066.html
   extra_text: "Gamestar"
