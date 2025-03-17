@@ -23,8 +23,8 @@ interests:
 
 affiliations:
     - affiliation:
-        title: "Ph.D. Candidate"
-        name: "Radboud University"
+        title: "Visiting Researcher"
+        name: "Max Planck Institute S&P"
         email: "mail@ruben-gonzalez.de"
         gpg: "mail@ruben-gonzalez.de.asc"
     - affiliation:
