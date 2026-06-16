@@ -11,7 +11,7 @@ authors:
 - P Schwabe
 date: "2023-11-05"
 
-publication: "TCHES"
+publication: "Transactions on Cryptographic Hardware and Embedded Systems"
 
 links:
     pdf: https://eprint.iacr.org/2023/1713.pdf

@@ -12,7 +12,7 @@ authors:
 - Bo-Yin Yan
 date: "2021-09-01"
 
-publication: "PQCrypto 2021"
+publication: "PQCrypto Conference"
 
 links:
     pdf: https://eprint.iacr.org/2021/662.pdf
